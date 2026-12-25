@@ -1,0 +1,8 @@
+dist/
+*.dylib
+*.so
+*.dll
+*.h
+*.zip
+*.sha256
+checksums.txt
